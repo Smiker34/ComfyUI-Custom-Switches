@@ -61,21 +61,30 @@ Node parameters:
 Example of `expand` mode:
 
 Input list:
+
+```text
 girl
 boy
+```
 
 Tag file:
+
+```text
 happy
 sad
 shy
+```
 
 Result:
+
+```text
 girl, happy
 girl, sad
 girl, shy
 boy, happy
 boy, sad
 boy, shy
+```
 
 Each subsequent `expand` multiplies the number of prompts.
 
