@@ -1,0 +1,11 @@
+armor
+plate armor
+leather armor
+robes
+wizard robes
+cloak
+cape
+futuristic suit
+mecha parts
+battle dress
+tactical gear

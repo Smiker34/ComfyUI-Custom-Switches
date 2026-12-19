@@ -1,0 +1,10 @@
+cinematic lighting
+dramatic shadows
+chiaroscuro
+volumetric lighting
+god rays
+lens flare
+low key lighting
+high key lighting
+silhouette
+moody lighting

@@ -1,0 +1,70 @@
+simple background
+white background
+black background
+gradient background
+solid color background
+room
+bedroom
+classroom
+office
+kitchen
+bathroom
+cafe
+library
+hospital room
+hotel room
+outdoors
+nature
+sky
+clouds
+blue sky
+sunset
+sunrise
+twilight
+night sky
+stars
+forest
+trees
+grass
+flowers
+mountain
+ocean
+beach
+river
+lake
+snow
+winter
+rain
+cherry blossoms
+autumn leaves
+city
+cityscape
+building
+street
+road
+alley
+park
+bridge
+night city
+neon lights
+cyberpunk city
+train station
+airport
+shopping mall
+rooftop
+balcony
+window view
+fantasy world
+magical forest
+castle
+ancient ruins
+temple
+space
+galaxy
+nebula
+futuristic city
+spaceship interior
+laboratory
+underwater
+crystal cave
+floating islands

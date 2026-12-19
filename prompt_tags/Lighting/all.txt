@@ -1,0 +1,52 @@
+pattern
+bokeh
+blur
+depth of field
+out of focus
+light rays
+lens flare
+sunlight
+shadows
+studio lighting
+backlight
+rim light
+soft lighting
+sunlight
+golden hour
+blue hour
+overcast
+dappled sunlight
+sunset
+sunrise
+moonlight
+starlight
+twilight
+bright daylight
+studio lighting
+soft lighting
+rim light
+backlighting
+front lighting
+side lighting
+three-point lighting
+diffused lighting
+even lighting
+cinematic lighting
+dramatic shadows
+chiaroscuro
+volumetric lighting
+god rays
+lens flare
+low key lighting
+high key lighting
+silhouette
+moody lighting
+neon lights
+glowing
+bioluminescence
+light particles
+bokeh
+light streaks
+cyberpunk lighting
+iridescent lighting
+glowing background

@@ -1,0 +1,15 @@
+simple background
+white background
+black background
+gradient background
+solid color background
+room
+bedroom
+classroom
+office
+kitchen
+bathroom
+cafe
+library
+hospital room
+hotel room

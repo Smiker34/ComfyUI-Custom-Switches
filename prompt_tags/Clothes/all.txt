@@ -1,0 +1,85 @@
+casual clothes
+t-shirt
+jeans
+hoodie
+sweater
+cardigan
+skirt
+shorts
+jacket
+denim jacket
+sneakers
+boots
+crop top
+oversized shirt
+formal wear
+dress
+elegant dress
+gown
+suit
+tuxedo
+blouse
+button-up shirt
+tie
+bowtie
+vest
+high heels
+school uniform
+sailor uniform
+serafuku
+pleated skirt
+blazer
+gym uniform
+tracksuit
+maid dress
+french maid
+kimono
+yukata
+miko
+shrine maiden
+nurse uniform
+armor
+plate armor
+leather armor
+robes
+wizard robes
+cloak
+cape
+futuristic suit
+mecha parts
+battle dress
+tactical gear
+glasses
+sunglasses
+hat
+cap
+beret
+necklace
+earrings
+bracelet
+scarf
+gloves
+belt
+hair ribbon
+hair bow
+choker
+watch
+lingerie
+bra
+panties
+lace
+see-through
+bodysuit
+corset
+stockings
+garter belt
+babydoll
+chemise
+swimsuit
+bikini
+one-piece swimsuit
+school swimsuit
+micro bikini
+slingshot swimsuit
+bandeau
+tankini

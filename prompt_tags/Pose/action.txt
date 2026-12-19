@@ -1,0 +1,10 @@
+dynamic pose
+running
+jumping
+crouching
+reaching out
+turning around
+looking back
+mid-air
+fighting stance
+dodging

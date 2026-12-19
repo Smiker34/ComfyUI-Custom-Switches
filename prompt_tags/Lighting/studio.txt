@@ -1,0 +1,9 @@
+studio lighting
+soft lighting
+rim light
+backlighting
+front lighting
+side lighting
+three-point lighting
+diffused lighting
+even lighting

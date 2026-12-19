@@ -1,0 +1,17 @@
+city
+cityscape
+building
+street
+road
+alley
+park
+bridge
+night city
+neon lights
+cyberpunk city
+train station
+airport
+shopping mall
+rooftop
+balcony
+window view

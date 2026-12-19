@@ -1,0 +1,15 @@
+glasses
+sunglasses
+hat
+cap
+beret
+necklace
+earrings
+bracelet
+scarf
+gloves
+belt
+hair ribbon
+hair bow
+choker
+watch

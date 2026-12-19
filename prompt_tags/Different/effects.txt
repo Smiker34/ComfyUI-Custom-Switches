@@ -1,0 +1,13 @@
+pattern
+bokeh
+blur
+depth of field
+out of focus
+light rays
+lens flare
+sunlight
+shadows
+studio lighting
+backlight
+rim light
+soft lighting

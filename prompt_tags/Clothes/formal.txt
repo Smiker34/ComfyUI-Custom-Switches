@@ -1,0 +1,12 @@
+formal wear
+dress
+elegant dress
+gown
+suit
+tuxedo
+blouse
+button-up shirt
+tie
+bowtie
+vest
+high heels

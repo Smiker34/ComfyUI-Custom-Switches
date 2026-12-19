@@ -1,0 +1,11 @@
+sunlight
+golden hour
+blue hour
+overcast
+dappled sunlight
+sunset
+sunrise
+moonlight
+starlight
+twilight
+bright daylight
